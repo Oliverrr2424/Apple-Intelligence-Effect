@@ -2,7 +2,7 @@
 
 Apple Intelligence–inspired animated glow border as a reusable React component.
 
-![Glow Demo](./glow_demo.png)
+![Glow Demo](https://raw.githubusercontent.com/Oliverrr2424/Apple-Intelligence-Effect/main/glow_demo.png)
 
 This package exposes:
 

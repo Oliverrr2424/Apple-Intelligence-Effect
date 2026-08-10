@@ -1,5 +1,5 @@
 import React from 'react'
-import { AppleIntelligenceGlow, AppleIntelligenceLockScreen } from 'apple-intelligence-lock-screen'
+import { AppleIntelligenceGlow, AppleIntelligenceLockScreen } from 'apple-intelligence-glow-react'
 import './App.css'
 
 function App() {

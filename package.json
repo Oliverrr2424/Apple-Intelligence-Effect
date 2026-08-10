@@ -1,12 +1,21 @@
 {
   "name": "apple-intelligence-glow-react",
-  "version": "1.0.4",
+  "version": "1.0.5",
   "description": "Apple Intelligence style animated glow border as a reusable React component.",
-  "main": "src/index.js",
-  "module": "src/index.js",
+  "main": "dist/index.cjs",
+  "module": "dist/index.mjs",
+  "exports": {
+    ".": {
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.cjs"
+    }
+  },
   "sideEffects": true,
+  "scripts": {
+    "build": "esbuild src/index.js --bundle --format=esm --outfile=dist/index.mjs --external:react --external:react-dom --loader:.js=jsx --loader:.jsx=jsx && esbuild src/index.js --bundle --format=cjs --outfile=dist/index.cjs --external:react --external:react-dom --loader:.js=jsx --loader:.jsx=jsx"
+  },
   "files": [
-    "src",
+    "dist",
     "README.md",
     "glow_demo.png"
   ],
@@ -23,10 +32,17 @@
     "react": ">=17.0.0",
     "react-dom": ">=17.0.0"
   },
+  "devDependencies": {
+    "esbuild": "^0.25.3"
+  },
   "license": "MIT",
-  "author": "",
+  "author": "Oliverrr2424",
   "repository": {
     "type": "git",
-    "url": ""
+    "url": "git+https://github.com/Oliverrr2424/Apple-Intelligence-Effect.git"
+  },
+  "homepage": "https://github.com/Oliverrr2424/Apple-Intelligence-Effect#readme",
+  "bugs": {
+    "url": "https://github.com/Oliverrr2424/Apple-Intelligence-Effect/issues"
   }
 }
